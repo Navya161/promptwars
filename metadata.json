@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "Personal AI Career Companion guiding students step by step from Class 10 stream discovery to roadmaps, projects, hackathons, and first internships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
